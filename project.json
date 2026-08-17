@@ -1,0 +1,17 @@
+{
+  "number": 471,
+  "name": "mariadb-reconcile-monitor",
+  "title": "MariaDB Reconcile Monitor",
+  "niche": "invoice and payment reconciliation",
+  "target_user": "finance operations",
+  "primary_skill": "MariaDB SQL",
+  "secondary_skills": "Monitor, validation, documentation, privacy-aware sample data",
+  "stack": "sql",
+  "kind": "sql",
+  "workflow": "monitor a stream of records and surface threshold changes for invoice and payment reconciliation.",
+  "input_data": "event records",
+  "expected_output": "alert cards and evidence",
+  "uniqueness": "Domain mariadb-reconcile addresses invoice and payment reconciliation; workflow monitor uses a different input and output from every other domain-workflow pair.",
+  "domain_index": 48,
+  "workflow_index": 1
+}
